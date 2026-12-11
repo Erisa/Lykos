@@ -38,6 +38,5 @@ jobs:
           push: true
           tags: |
             ghcr.io/erisa/lykos:latest
-            erisamoe/lykos:latest
           cache-from: type=local,src=/tmp/.buildx-cache
           cache-to: type=local,dest=/tmp/.buildx-cache
